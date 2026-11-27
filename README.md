@@ -52,6 +52,7 @@ building scalable, secure and user-friendly digital solutions.
 | Project | Description |
 |---------|-------------|
 | [Yoga Web App](https://github.com/lwithwma95/yogaapp_2026) | Event and attendance management |
+| [Assam Flood Survey App](https://github.com/lwithwma95/floodsurveyapp-backend) | Flood Household Survey |
 | [Cadre Management System](https://github.com/lwithwma95/cadremangmtsystem) | Community cadre management |
 | [Wild Souls United](https://github.com/lwithwma95/wildsoulsunitedbackend) | Motorcycle community platform |
 | [Loan Application](https://github.com/lwithwma95/loanappbackend) | Financial application management |
